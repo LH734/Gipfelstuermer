@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testseite Prüfungsarten</title>
+  <link rel="stylesheet" href="../../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../../css/app.css">
+  <script defer src="../../lib/katex/katex.min.js"></script>
+  <script defer src="../../lib/katex/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <main class="seite">
+    <h1>Testseite: Prüfungsarten</h1>
+    <p class="leise">Zeigt alle Teile einer Prüfungsart aus spiel.json einzeln, ohne Spielstand. Aufruf mit ?typ=zahl, auswahl, zuordnen, geg_ges, formel, reihenfolge oder fehlersuche.</p>
+    <nav id="typen" class="aktionen"></nav>
+    <div id="liste"></div>
+  </main>
+  <script type="module">
+    import { h, t } from '../../js/dom.js';
+    import { baueTeil } from '../../js/teile.js';
+    import { zeichneAbbildung } from '../../js/abbildungen.js';
+    const typen = ['zahl', 'auswahl', 'zuordnen', 'geg_ges', 'formel', 'reihenfolge', 'fehlersuche'];
+    const typ = new URLSearchParams(location.search).get('typ') || 'zahl';
+    document.getElementById('typen').append(...typen.map((x) => h('a', { class: `knopf ${x === typ ? 'haupt' : ''}`, href: `?typ=${x}`, text: x })));
+    const daten = await (await fetch('../../spiel.json')).json();
+    const liste = document.getElementById('liste');
+    for (const level of daten.level) {
+      for (const teil of level.teile.filter((x) => x.pruefung.typ === typ)) {
+        const kontextEl = t('p', level.kontext, { class: 'kontext' });
+        const box = h('section', { class: 'teile', dataset: { welt: level.welt }, style: 'margin:18px 0' },
+          h('h2', { text: `${level.id}${teil.id} · ${level.titel}` }),
+          h('div', { class: 'aufgabe' }, kontextEl, zeichneAbbildung(level.abbildung)));
+        box.append(baueTeil(teil, { level, kontextEl, tol: daten.meta.toleranz_rel }).el);
+        liste.append(box);
+      }
+    }
+  </script>
+</body>
+</html>
