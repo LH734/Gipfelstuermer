@@ -1,0 +1,12 @@
+{
+  "name": "Gipfelstürmer",
+  "short_name": "Gipfelstürmer",
+  "description": "Lernspiel Physik Klasse 7: Arbeit, Energie und Leistung",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f7",
+  "theme_color": "#2b3a55",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

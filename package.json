@@ -1,0 +1,17 @@
+{
+  "name": "gipfelstuermer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "daten": "python3 spiel_inhalt.py spiel.json",
+    "katex": "node tools/katex-kopieren.mjs",
+    "test": "node --test tests/unit/",
+    "e2e": "playwright test",
+    "server": "python3 -m http.server 8765"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "katex": "^0.19.1"
+  }
+}

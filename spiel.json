@@ -1,0 +1,2271 @@
+{
+ "meta": {
+  "titel": "Gipfelstürmer",
+  "untertitel": "Arbeit, Energie und Leistung",
+  "klasse": "Physik Klasse 7",
+  "stand": "2026-12-07",
+  "ortsfaktor": 9.81,
+  "toleranz_rel": 0.01,
+  "regeln": {
+   "sterne": "Je Level drei Sterne: alle Teile im ersten Versuch ohne Hilfe; zwei Sterne: höchstens zwei Fehlversuche oder Hilfen; ein Stern: geschafft.",
+   "freischalten": "Die Lager werden nacheinander frei: Ein Lager öffnet sich, wenn alle Level des vorigen Lagers geschafft sind. Die Zusatzroute öffnet sich nach dem Gipfel. Lukas kann über ?lehrer=1 alles freischalten.",
+   "rueckmeldung": "Trifft eine Eingabe einen Wert aus fehler[], erscheint dessen Hinweis. Liegt sie um den Faktor 10, 60, 100, 1000 oder 3600 daneben, erscheint „Prüfe die Einheiten.“ Sonst: „Noch nicht richtig.“ Beim zweiten Fehlversuch die nächste Hilfe, nach dem dritten die Lösung.",
+   "serie": "Fünf richtige Teile in Folge ohne Hilfe geben einen Bonusstern."
+  },
+  "hinweis_rechnen": "Rechne mit g = 9,81 N/kg und runde auf zwei Nachkommastellen. Rechnungen im Hefter, das Ergebnis in die App."
+ },
+ "welten": [
+  {
+   "id": "G",
+   "name": "Gewichtskraft",
+   "lager": "Basislager",
+   "thema": "Masse, Gewichtskraft und Ortsfaktor",
+   "merke": [
+    "$F_G = m \\cdot g$ mit $g = 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}}$",
+    "Die Masse in kg, die Gewichtskraft in N."
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Arbeit",
+   "lager": "Lager 1",
+   "thema": "Mechanische Arbeit und ihre Arten",
+   "merke": [
+    "Mechanische Arbeit wird verrichtet, wenn ein Körper durch eine Kraft bewegt, gebremst oder verformt wird.",
+    "$W = F \\cdot s$, Einheit 1 Nm = 1 J",
+    "Ohne Weg in Richtung der Kraft wird keine Arbeit verrichtet."
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Energie",
+   "lager": "Lager 2",
+   "thema": "Energie, Energieformen und Energieerhaltung",
+   "merke": [
+    "Energie ist die Fähigkeit, Arbeit zu verrichten, Wärme abzugeben oder Licht auszusenden.",
+    "Formelzeichen $E$, Einheit 1 J. Verrichtete Arbeit ist übertragene Energie: $W = \\Delta E$.",
+    "Energie kann weder erzeugt noch vernichtet werden. Sie wird nur umgewandelt."
+   ]
+  },
+  {
+   "id": "N",
+   "name": "Wirkungsgrad",
+   "lager": "Lager 3",
+   "thema": "Nutzbare und aufgewandte Energie",
+   "merke": [
+    "Der Wirkungsgrad gibt das Verhältnis aus nutzbarer zu aufgewandter Energie an.",
+    "$\\eta = \\dfrac{E_{nutz}}{E_{auf}}$, keine Einheit oder in Prozent",
+    "Der Wirkungsgrad liegt immer zwischen 0 und 100 %."
+   ]
+  },
+  {
+   "id": "L",
+   "name": "Leistung",
+   "lager": "Lager 4",
+   "thema": "Mechanische Leistung",
+   "merke": [
+    "Die mechanische Leistung gibt an, wie viel mechanische Arbeit in jeder Sekunde verrichtet wird.",
+    "$P = W : t$, Einheit 1 W = 1 J/s, 1 kW = 1 000 W",
+    "Achtung: $W$ ist das Formelzeichen der Arbeit, W (Watt) die Einheit der Leistung."
+   ]
+  },
+  {
+   "id": "X",
+   "name": "Gipfel",
+   "lager": "Gipfel",
+   "thema": "Alles gemischt",
+   "merke": [
+    "Kraft in N, Arbeit und Energie in J, Leistung in W, Wirkungsgrad ohne Einheit."
+   ]
+  },
+  {
+   "id": "Z",
+   "name": "Zusatzroute",
+   "lager": "Zusatzroute",
+   "thema": "Für alle, die oben angekommen sind",
+   "merke": [
+    "Mehrere Schritte nacheinander, wie in der Leistungskontrolle."
+   ]
+  }
+ ],
+ "level": [
+  {
+   "id": "G1",
+   "welt": "G",
+   "art": "Memory",
+   "titel": "Drei Größen, drei Einheiten",
+   "minuten": 1.5,
+   "kontext": "Für die Gewichtskraft brauchst du drei Größen.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jeder Größe ihr Formelzeichen und ihre Einheit zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Größe",
+       "Formelzeichen",
+       "Einheit"
+      ],
+      "zeilen": [
+       [
+        "Masse",
+        "$m$",
+        "kg"
+       ],
+       [
+        "Gewichtskraft",
+        "$F_G$",
+        "N"
+       ],
+       [
+        "Ortsfaktor",
+        "$g$",
+        "N/kg"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Die Kraft misst man in Newton."
+     ],
+     "loesung": [
+      "Masse: $m$ in kg · Gewichtskraft: $F_G$ in N · Ortsfaktor: $g$ in N/kg"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Lege die Formel für die Gewichtskraft.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$F_G$",
+       "$m$",
+       "$g$",
+       "=",
+       "·",
+       ":"
+      ],
+      "loesungen": [
+       [
+        "$F_G$",
+        "=",
+        "$m$",
+        "·",
+        "$g$"
+       ],
+       [
+        "$F_G$",
+        "=",
+        "$g$",
+        "·",
+        "$m$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Die Gewichtskraft ist das Produkt aus zwei Größen."
+     ],
+     "loesung": [
+      "$F_G = m \\cdot g$"
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "id": "G2",
+   "welt": "G",
+   "art": "Blitzrunde",
+   "titel": "Drei schnelle Rechnungen",
+   "minuten": 2,
+   "kontext": "Rechne mit $g = 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}}$ und runde auf zwei Nachkommastellen. Nutze den Taschenrechner.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ein Schulranzen hat die Masse 6 kg. Berechne seine Gewichtskraft.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 58.86,
+      "einheit": "N",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 60,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 6,
+        "hinweis": "Du hast die Masse abgeschrieben. Masse und Gewichtskraft sind verschiedene Größen: $F_G = m \\cdot g$."
+       },
+       {
+        "wert": 0.61,
+        "hinweis": "Du hast geteilt. Bei der Gewichtskraft wird multipliziert."
+       }
+      ]
+     },
+     "hilfen": [
+      "$F_G = m \\cdot g$"
+     ],
+     "loesung": [
+      "$F_G = 6\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 58{,}86\\,\\mathrm{N}$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Eine Tafel Schokolade hat die Masse 100 g. Berechne ihre Gewichtskraft.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 0.98,
+      "einheit": "N",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 981,
+        "hinweis": "Die Masse muss in Kilogramm stehen: 100 g = 0,1 kg."
+       },
+       {
+        "wert": 1,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "Rechne die Masse zuerst in Kilogramm um.",
+      "100 g = 0,1 kg"
+     ],
+     "loesung": [
+      "$F_G = 0{,}1\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 0{,}98\\,\\mathrm{N}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Auf eine Kiste wirkt die Gewichtskraft 490,5 N. Berechne ihre Masse.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 50.0,
+      "einheit": "kg",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 4811.81,
+        "hinweis": "Du hast multipliziert. Gesucht ist die Masse: $m = F_G : g$."
+       },
+       {
+        "wert": 49.05,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "Stelle $F_G = m \\cdot g$ nach $m$ um.",
+      "$m = F_G : g$"
+     ],
+     "loesung": [
+      "$m = \\dfrac{F_G}{g} = \\dfrac{490{,}5\\,\\mathrm{N}}{9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}}} = 50\\,\\mathrm{kg}$"
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F4",
+    "F5",
+    "F11"
+   ]
+  },
+  {
+   "id": "G3",
+   "welt": "G",
+   "art": "Konfusius",
+   "titel": "Konfusius rechnet",
+   "minuten": 1,
+   "kontext": "Konfusius berechnet die Gewichtskraft eines Fahrrads mit der Masse 15 kg.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Tippe auf die Zeile, in der der Fehler steht.",
+     "pruefung": {
+      "typ": "fehlersuche",
+      "zeilen": [
+       "geg.:  $m = 15\\,\\mathrm{kg}$     ges.:  $F_G$",
+       "$F_G = m \\cdot g$",
+       "$F_G = 15\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}}$",
+       "$F_G = 147{,}15\\,\\mathrm{kg}$"
+      ],
+      "falsch": 3
+     },
+     "hilfen": [
+      "Prüfe die Einheit im Ergebnis."
+     ],
+     "loesung": [
+      "Die letzte Zeile: Eine Kraft hat die Einheit Newton. Richtig ist $F_G = 147{,}15\\,\\mathrm{N}$."
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib an, was Konfusius falsch gemacht hat.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Die Einheit muss N heißen, nicht kg.",
+       "Er hätte durch g teilen müssen.",
+       "Die Masse muss in Gramm eingesetzt werden.",
+       "Er hätte mit 10 rechnen müssen."
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Welche Einheit hat eine Kraft?"
+     ],
+     "loesung": [
+      "Die Rechnung stimmt, nur die Einheit nicht: Kräfte werden in Newton angegeben."
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F2"
+   ]
+  },
+  {
+   "id": "A1",
+   "welt": "A",
+   "art": "Memory",
+   "titel": "Die Größen der Arbeit",
+   "minuten": 1.5,
+   "kontext": "Für die mechanische Arbeit brauchst du drei Größen.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jeder Größe ihr Formelzeichen und ihre Einheit zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Größe",
+       "Formelzeichen",
+       "Einheit"
+      ],
+      "zeilen": [
+       [
+        "Arbeit",
+        "$W$",
+        "J"
+       ],
+       [
+        "Kraft",
+        "$F$",
+        "N"
+       ],
+       [
+        "Weg",
+        "$s$",
+        "m"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Die Arbeit hat dieselbe Einheit wie die Energie."
+     ],
+     "loesung": [
+      "Arbeit: $W$ in J · Kraft: $F$ in N · Weg: $s$ in m"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib an, welche Einheit dasselbe ist wie 1 J.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "1 Nm",
+       "1 N/m",
+       "1 W",
+       "1 kg · m"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Setze die Einheiten in $W = F \\cdot s$ ein."
+     ],
+     "loesung": [
+      "1 J = 1 N · 1 m = 1 Nm"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Lege die Formel für die Arbeit.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$W$",
+       "$F$",
+       "$s$",
+       "=",
+       "·",
+       ":"
+      ],
+      "loesungen": [
+       [
+        "$W$",
+        "=",
+        "$F$",
+        "·",
+        "$s$"
+       ],
+       [
+        "$W$",
+        "=",
+        "$s$",
+        "·",
+        "$F$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Kraft und Weg werden multipliziert."
+     ],
+     "loesung": [
+      "$W = F \\cdot s$"
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "id": "A2",
+   "welt": "A",
+   "art": "Memory",
+   "titel": "Arbeit oder nicht?",
+   "minuten": 1.5,
+   "kontext": "Nicht jede Anstrengung ist mechanische Arbeit.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jedem Vorgang die Art der Arbeit zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Vorgang",
+       "Art der Arbeit"
+      ],
+      "zeilen": [
+       [
+        "Ein Koffer wird auf die Gepäckablage gehoben.",
+        "Hubarbeit"
+       ],
+       [
+        "Ein Schlitten wird über ebenen Schnee gezogen.",
+        "Reibungsarbeit"
+       ],
+       [
+        "Eine Feder wird zusammengedrückt.",
+        "Verformungsarbeit"
+       ],
+       [
+        "Ein Radfahrer fährt an der Ampel an.",
+        "Beschleunigungsarbeit"
+       ],
+       [
+        "Du hältst eine schwere Tasche ruhig in der Hand.",
+        "keine Arbeit"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Wozu wird die Kraft gebraucht: zum Heben, gegen Reibung, zum Verformen oder zum Schnellerwerden?",
+      "Ohne Weg wird keine Arbeit verrichtet."
+     ],
+     "loesung": [
+      "Heben: Hubarbeit · Ziehen gegen die Reibung: Reibungsarbeit · Zusammendrücken: Verformungsarbeit · Anfahren: Beschleunigungsarbeit · Halten: keine Arbeit, kein Weg"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Du trägst die Tasche waagerecht über den Schulhof. Entscheide, ob du dabei Hubarbeit verrichtest.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Nein, die Kraft wirkt nach oben, der Weg verläuft waagerecht.",
+       "Ja, weil eine Kraft wirkt.",
+       "Ja, weil ein Weg zurückgelegt wird.",
+       "Nein, weil die Tasche zu leicht ist."
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "In welche Richtung wirkt deine Haltekraft? In welche Richtung bewegst du die Tasche?"
+     ],
+     "loesung": [
+      "Keine Hubarbeit: Die Haltekraft wirkt nach oben, die Tasche bewegt sich waagerecht. Arbeit braucht Kraft und Weg in dieselbe Richtung."
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F8"
+   ]
+  },
+  {
+   "id": "A3",
+   "welt": "A",
+   "art": "Mission",
+   "titel": "Der Baukran",
+   "minuten": 3.5,
+   "kontext": "Ein Baukran hebt eine Palette mit der Masse 250 kg in 20 s um 8 m nach oben. Berechne die verrichtete Arbeit.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Tippe auf die markierten Angaben und ordne jeder ihr Formelzeichen zu. Gib dann die gesuchte Größe an.",
+     "pruefung": {
+      "typ": "geg_ges",
+      "angaben": [
+       {
+        "text": "250 kg",
+        "groesse": "$m$"
+       },
+       {
+        "text": "20 s",
+        "groesse": "$t$"
+       },
+       {
+        "text": "8 m",
+        "groesse": "$s$"
+       }
+      ],
+      "symbole": [
+       "$m$",
+       "$F_G$",
+       "$s$",
+       "$t$",
+       "$W$",
+       "$P$"
+      ],
+      "gesucht": "$W$"
+     },
+     "hilfen": [
+      "„um 8 m nach oben“ ist der Weg."
+     ],
+     "loesung": [
+      "geg.: $m = 250\\,\\mathrm{kg}$, $t = 20\\,\\mathrm{s}$, $s = 8\\,\\mathrm{m}$     ges.: $W$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib an, welche Angabe du für die Arbeit nicht brauchst.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "die Zeit 20 s",
+       "die Masse 250 kg",
+       "den Weg 8 m"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Welche Größen stehen in $W = F \\cdot s$?"
+     ],
+     "loesung": [
+      "Die Zeit: Für die Arbeit zählen nur Kraft und Weg. Die Zeit braucht man erst für die Leistung."
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Gib an, welche Kraft du in $W = F \\cdot s$ einsetzt.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "die Gewichtskraft der Palette",
+       "die Masse der Palette",
+       "den Ortsfaktor",
+       "die Zeit"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Beim Heben muss der Kran die Palette gegen ihre Gewichtskraft nach oben ziehen."
+     ],
+     "loesung": [
+      "Die Hubkraft ist so groß wie die Gewichtskraft. Also zuerst $F_G$ berechnen."
+     ],
+     "id": "c"
+    },
+    {
+     "text": "Berechne die Gewichtskraft der Palette.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 2452.5,
+      "einheit": "N",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 2500,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 25.48,
+        "hinweis": "Du hast geteilt. $F_G = m \\cdot g$."
+       }
+      ]
+     },
+     "hilfen": [
+      "$F_G = m \\cdot g$"
+     ],
+     "loesung": [
+      "$F_G = 250\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 2\\,452{,}5\\,\\mathrm{N}$"
+     ],
+     "id": "d"
+    },
+    {
+     "text": "Berechne die Arbeit.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 19620.0,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 2000,
+        "hinweis": "Du hast die Masse eingesetzt. In die Formel gehört eine Kraft: erst $F_G = m \\cdot g$ berechnen."
+       },
+       {
+        "wert": 20000,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 49050.0,
+        "hinweis": "Du hast die Zeit statt des Wegs eingesetzt. Der Weg ist die Höhe: 8 m."
+       }
+      ]
+     },
+     "hilfen": [
+      "$W = F_G \\cdot s$"
+     ],
+     "loesung": [
+      "$W = 2\\,452{,}5\\,\\mathrm{N} \\cdot 8\\,\\mathrm{m} = 19\\,620\\,\\mathrm{J}$"
+     ],
+     "id": "e"
+    },
+    {
+     "text": "Gib die Arbeit in Kilojoule an.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 19.62,
+      "einheit": "kJ",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 19620.0,
+        "hinweis": "Teile durch 1 000: 1 kJ = 1 000 J."
+       }
+      ]
+     },
+     "hilfen": [
+      "1 kJ = 1 000 J"
+     ],
+     "loesung": [
+      "$19\\,620\\,\\mathrm{J} = 19{,}62\\,\\mathrm{kJ}$"
+     ],
+     "id": "f"
+    }
+   ],
+   "fehlerbilder": [
+    "F3",
+    "F7",
+    "F4",
+    "F11"
+   ]
+  },
+  {
+   "id": "E1",
+   "welt": "E",
+   "art": "Memory",
+   "titel": "Energieformen erkennen",
+   "minuten": 1.5,
+   "kontext": "In jedem Beispiel steckt Energie in einer bestimmten Form.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jedem Beispiel die Energieform zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Beispiel",
+       "Energieform"
+      ],
+      "zeilen": [
+       [
+        "Wasser im Stausee",
+        "Lageenergie"
+       ],
+       [
+        "gespannte Feder",
+        "Spannenergie"
+       ],
+       [
+        "rollender Ball",
+        "Bewegungsenergie"
+       ],
+       [
+        "heißer Tee",
+        "thermische Energie"
+       ],
+       [
+        "Benzin im Tank",
+        "chemische Energie"
+       ],
+       [
+        "Sonnenlicht",
+        "Strahlungsenergie"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Lage, Spannung und Bewegung gehören zur mechanischen Energie."
+     ],
+     "loesung": [
+      "Stausee: Lageenergie · Feder: Spannenergie · Ball: Bewegungsenergie · Tee: thermische Energie · Benzin: chemische Energie · Sonnenlicht: Strahlungsenergie"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib Formelzeichen und Einheit der Energie an.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "$E$ und J",
+       "$E$ und N",
+       "$W$ und W",
+       "$P$ und J"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Arbeit und Energie haben dieselbe Einheit."
+     ],
+     "loesung": [
+      "Formelzeichen $E$, Einheit 1 J (Joule)"
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F10",
+    "F1"
+   ]
+  },
+  {
+   "id": "E2",
+   "welt": "E",
+   "art": "Bild",
+   "titel": "Die Achterbahn",
+   "minuten": 1.5,
+   "kontext": "Ein Wagen startet ohne Antrieb oben am ersten Hügel (A), fährt hinunter in die Senke (B) und auf einen zweiten, niedrigeren Hügel (C). Die Reibung wird nicht beachtet.",
+   "abbildung": {
+    "typ": "achterbahn",
+    "punkte": {
+     "A": "erster Hügel, am höchsten",
+     "B": "Senke, am tiefsten",
+     "C": "zweiter Hügel, niedriger als A"
+    }
+   },
+   "teile": [
+    {
+     "text": "Gib an, an welcher Stelle die Lageenergie am größten ist.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "A",
+       "B",
+       "C"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Wo ist der Wagen am höchsten?"
+     ],
+     "loesung": [
+      "Bei A: Dort ist der Wagen am höchsten."
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib an, an welcher Stelle die Bewegungsenergie am größten ist.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "B",
+       "A",
+       "C"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Wo ist der Wagen am schnellsten?"
+     ],
+     "loesung": [
+      "Bei B: Die Lageenergie ist dort vollständig in Bewegungsenergie umgewandelt."
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Beschreibe, welche Energie der Wagen bei C hat.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Lageenergie und Bewegungsenergie",
+       "nur Lageenergie",
+       "nur Bewegungsenergie",
+       "keine Energie"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Der Wagen ist bei C oben, aber noch nicht so hoch wie bei A."
+     ],
+     "loesung": [
+      "Lageenergie und Bewegungsenergie: Nur ein Teil ist wieder in Lageenergie umgewandelt, der Wagen rollt weiter."
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F10"
+   ]
+  },
+  {
+   "id": "E3",
+   "welt": "E",
+   "art": "Kette",
+   "titel": "Licht vom Fahrrad",
+   "minuten": 1.5,
+   "kontext": "Beim Fahrradfahren treibt das Rad einen Dynamo an. Der Dynamo versorgt die Lampe.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Bringe die Energieformen in die richtige Reihenfolge.",
+     "pruefung": {
+      "typ": "reihenfolge",
+      "elemente": [
+       "chemische Energie (Muskeln)",
+       "Bewegungsenergie (Rad)",
+       "elektrische Energie (Dynamo)",
+       "Strahlungsenergie (Lampe)"
+      ]
+     },
+     "hilfen": [
+      "Womit beginnt alles? Woher bekommt der Körper seine Energie?"
+     ],
+     "loesung": [
+      "chemische Energie → Bewegungsenergie → elektrische Energie → Strahlungsenergie"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Vor der Ampel bremst du bis zum Stillstand. Gib an, was mit der Bewegungsenergie geschieht.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Sie wird in thermische Energie umgewandelt.",
+       "Sie ist verbraucht.",
+       "Sie ist vernichtet.",
+       "Sie bleibt im Fahrrad gespeichert."
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Energie kann weder erzeugt noch vernichtet werden.",
+      "Bremse und Reifen werden beim Bremsen warm."
+     ],
+     "loesung": [
+      "Sie wird in thermische Energie umgewandelt. Bremse und Reifen werden warm."
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F10"
+   ]
+  },
+  {
+   "id": "E4",
+   "welt": "E",
+   "art": "Mission",
+   "titel": "Der Rucksack auf dem Schrank",
+   "minuten": 1.5,
+   "kontext": "Ein Schüler hebt seinen Rucksack mit der Masse 8 kg auf einen 1,5 m hohen Schrank.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Berechne die verrichtete Hubarbeit.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 117.72,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 12,
+        "hinweis": "Du hast die Masse eingesetzt. In die Formel gehört eine Kraft: erst $F_G = m \\cdot g$ berechnen."
+       },
+       {
+        "wert": 120,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 78.48,
+        "hinweis": "Das ist erst die Gewichtskraft. Multipliziere noch mit dem Weg."
+       }
+      ]
+     },
+     "hilfen": [
+      "Zuerst die Gewichtskraft: $F_G = m \\cdot g$.",
+      "Dann $W = F_G \\cdot s$."
+     ],
+     "loesung": [
+      "$F_G = 8\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 78{,}48\\,\\mathrm{N}$",
+      "$W = 78{,}48\\,\\mathrm{N} \\cdot 1{,}5\\,\\mathrm{m} = 117{,}72\\,\\mathrm{J}$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Gib an, um wie viel die Lageenergie des Rucksacks zunimmt.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "um 117,72 J",
+       "um 0 J",
+       "um 78,48 N",
+       "um 8 kg"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Verrichtete Arbeit ist übertragene Energie: $W = \\Delta E$."
+     ],
+     "loesung": [
+      "Um 117,72 J: Die Hubarbeit steckt jetzt als Lageenergie im Rucksack."
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F3",
+    "F10",
+    "F11"
+   ]
+  },
+  {
+   "id": "N1",
+   "welt": "N",
+   "art": "Memory",
+   "titel": "Die Größen des Wirkungsgrads",
+   "minuten": 1.5,
+   "kontext": "Beim Wirkungsgrad kommt es darauf an, welche Energie oben und welche unten steht.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jeder Größe ihr Formelzeichen und ihre Einheit zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Größe",
+       "Formelzeichen",
+       "Einheit"
+      ],
+      "zeilen": [
+       [
+        "aufgewandte Energie",
+        "$E_{auf}$",
+        "J"
+       ],
+       [
+        "nutzbare Energie",
+        "$E_{nutz}$",
+        "J"
+       ],
+       [
+        "Wirkungsgrad",
+        "$\\eta$",
+        "keine Einheit"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Beide Energien haben die Einheit Joule. Beim Teilen kürzt sie sich weg."
+     ],
+     "loesung": [
+      "aufgewandte Energie: $E_{auf}$ in J · nutzbare Energie: $E_{nutz}$ in J · Wirkungsgrad: $\\eta$ ohne Einheit oder in Prozent"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Lege die Formel für den Wirkungsgrad.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$\\eta$",
+       "$E_{nutz}$",
+       "$E_{auf}$",
+       "$E_{therm}$",
+       "=",
+       ":",
+       "·"
+      ],
+      "loesungen": [
+       [
+        "$\\eta$",
+        "=",
+        "$E_{nutz}$",
+        ":",
+        "$E_{auf}$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Die nutzbare Energie steht oben.",
+      "Unten steht alles, was hineingeht."
+     ],
+     "loesung": [
+      "$\\eta = E_{nutz} : E_{auf}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Wähle alle Werte aus, die als Wirkungsgrad möglich sind.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "0,35",
+       "35 %",
+       "1,4",
+       "140 %",
+       "35 J"
+      ],
+      "richtig": [
+       0,
+       1
+      ],
+      "mehrfach": true
+     },
+     "hilfen": [
+      "Der Wirkungsgrad liegt zwischen 0 und 1, also zwischen 0 und 100 %."
+     ],
+     "loesung": [
+      "0,35 und 35 % bedeuten dasselbe. Werte über 1 widersprechen dem Energieerhaltungssatz, Joule ist keine Einheit des Wirkungsgrads."
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F2",
+    "F6"
+   ]
+  },
+  {
+   "id": "N2",
+   "welt": "N",
+   "art": "Mission",
+   "titel": "Der Wasserkocher",
+   "minuten": 2,
+   "kontext": "Ein Wasserkocher nimmt 200 kJ elektrische Energie auf. Davon erwärmen 180 kJ das Wasser. Die übrigen 20 kJ gehen an die Umgebung. Berechne den Wirkungsgrad.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Tippe auf die markierten Angaben und ordne jeder ihr Formelzeichen zu. Gib dann die gesuchte Größe an.",
+     "pruefung": {
+      "typ": "geg_ges",
+      "angaben": [
+       {
+        "text": "200 kJ",
+        "groesse": "$E_{auf}$"
+       },
+       {
+        "text": "180 kJ",
+        "groesse": "$E_{nutz}$"
+       },
+       {
+        "text": "20 kJ",
+        "groesse": "$E_{therm}$"
+       }
+      ],
+      "symbole": [
+       "$E_{auf}$",
+       "$E_{nutz}$",
+       "$E_{therm}$",
+       "$\\eta$",
+       "$W$",
+       "$P$"
+      ],
+      "gesucht": "$\\eta$"
+     },
+     "hilfen": [
+      "Aufgewandt ist alles, was hineingeht. Nutzbar ist, was dem Zweck dient.",
+      "Wozu ist ein Wasserkocher da?"
+     ],
+     "loesung": [
+      "geg.: $E_{auf} = 200\\,\\mathrm{kJ}$, $E_{nutz} = 180\\,\\mathrm{kJ}$, $E_{therm} = 20\\,\\mathrm{kJ}$     ges.: $\\eta$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne den Wirkungsgrad als Dezimalzahl.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 0.9,
+      "einheit": "",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 1.11,
+        "hinweis": "Du hast die Werte vertauscht. Oben steht die nutzbare Energie, der Wirkungsgrad ist immer kleiner als 1."
+       },
+       {
+        "wert": 0.1,
+        "hinweis": "Du hast die Energie eingesetzt, die an die Umgebung geht. Oben steht die nutzbare Energie."
+       },
+       {
+        "wert": 9,
+        "hinweis": "Unten steht die aufgewandte Energie, also alles, was hineingeht."
+       }
+      ]
+     },
+     "hilfen": [
+      "$\\eta = E_{nutz} : E_{auf}$"
+     ],
+     "loesung": [
+      "$\\eta = \\dfrac{180\\,\\mathrm{kJ}}{200\\,\\mathrm{kJ}} = 0{,}9$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Gib den Wirkungsgrad in Prozent an.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 90,
+      "einheit": "%",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 0.9,
+        "hinweis": "Das ist die Dezimalzahl. Für Prozent mit 100 multiplizieren."
+       }
+      ]
+     },
+     "hilfen": [
+      "Multipliziere mit 100 %."
+     ],
+     "loesung": [
+      "$0{,}9 = 90\\,\\%$"
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "id": "N3",
+   "welt": "N",
+   "art": "Bild",
+   "titel": "Die LED-Lampe",
+   "minuten": 1.5,
+   "kontext": "Eine LED-Lampe gibt in jeder Sekunde 30 J als Licht ab. 70 J werden in thermische Energie umgewandelt.",
+   "abbildung": {
+    "typ": "fluss",
+    "auf": "?",
+    "nutz": "Licht: 30 J",
+    "rest": "Wärme: 70 J"
+   },
+   "teile": [
+    {
+     "text": "Bestimme die aufgewandte elektrische Energie je Sekunde.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 100,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 40,
+        "hinweis": "Die Energien werden addiert: Alles, was herauskommt, ist vorher hineingegangen."
+       }
+      ]
+     },
+     "hilfen": [
+      "Nach dem Energieerhaltungssatz geht keine Energie verloren.",
+      "Die aufgewandte Energie ist die Summe aus Licht und Wärme."
+     ],
+     "loesung": [
+      "$E_{auf} = 30\\,\\mathrm{J} + 70\\,\\mathrm{J} = 100\\,\\mathrm{J}$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne den Wirkungsgrad als Dezimalzahl.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 0.3,
+      "einheit": "",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 0.43,
+        "hinweis": "Unten steht die gesamte aufgewandte Energie, nicht nur die Wärme."
+       },
+       {
+        "wert": 0.7,
+        "hinweis": "Die Wärme ist hier nicht nutzbar. Nutzbar ist das Licht."
+       },
+       {
+        "wert": 3.33,
+        "hinweis": "Du hast vertauscht. Der Wirkungsgrad ist immer kleiner als 1."
+       }
+      ]
+     },
+     "hilfen": [
+      "Nutzbar ist bei einer Lampe das Licht."
+     ],
+     "loesung": [
+      "$\\eta = \\dfrac{30\\,\\mathrm{J}}{100\\,\\mathrm{J}} = 0{,}3$"
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F6"
+   ]
+  },
+  {
+   "id": "N4",
+   "welt": "N",
+   "art": "Blitzrunde",
+   "titel": "Der Elektromotor",
+   "minuten": 1,
+   "kontext": "Ein Elektromotor hat den Wirkungsgrad 0,8. Er nimmt 5 kJ elektrische Energie auf.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Stelle die Formel nach der nutzbaren Energie um.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$\\eta$",
+       "$E_{nutz}$",
+       "$E_{auf}$",
+       "=",
+       ":",
+       "·"
+      ],
+      "loesungen": [
+       [
+        "$E_{nutz}$",
+        "=",
+        "$\\eta$",
+        "·",
+        "$E_{auf}$"
+       ],
+       [
+        "$E_{nutz}$",
+        "=",
+        "$E_{auf}$",
+        "·",
+        "$\\eta$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Multipliziere beide Seiten von $\\eta = E_{nutz} : E_{auf}$ mit $E_{auf}$."
+     ],
+     "loesung": [
+      "$E_{nutz} = \\eta \\cdot E_{auf}$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne die nutzbare Energie.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 4.0,
+      "einheit": "kJ",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 6.25,
+        "hinweis": "Du hast geteilt. Die nutzbare Energie ist kleiner als die aufgewandte: multiplizieren."
+       },
+       {
+        "wert": 1,
+        "hinweis": "Das ist die Energie, die nicht nutzbar ist."
+       }
+      ]
+     },
+     "hilfen": [
+      "$E_{nutz} = \\eta \\cdot E_{auf}$"
+     ],
+     "loesung": [
+      "$E_{nutz} = 0{,}8 \\cdot 5\\,\\mathrm{kJ} = 4\\,\\mathrm{kJ}$"
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "id": "L1",
+   "welt": "L",
+   "art": "Memory",
+   "titel": "Das doppelte W",
+   "minuten": 2,
+   "kontext": "Der Buchstabe W kommt zweimal vor: einmal als Formelzeichen, einmal als Einheit.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jeder Größe ihr Formelzeichen und ihre Einheit zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Größe",
+       "Formelzeichen",
+       "Einheit"
+      ],
+      "zeilen": [
+       [
+        "Leistung",
+        "$P$",
+        "W"
+       ],
+       [
+        "Arbeit",
+        "$W$",
+        "J"
+       ],
+       [
+        "Zeit",
+        "$t$",
+        "s"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Die Leistung wird in Watt gemessen, die Arbeit in Joule."
+     ],
+     "loesung": [
+      "Leistung: $P$ in W (Watt) · Arbeit: $W$ in J (Joule) · Zeit: $t$ in s"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Ein Mixer hat die Leistung $P = 500\\,\\mathrm{W}$. Gib an, was W hier bedeutet.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "die Einheit Watt",
+       "die Arbeit",
+       "den Weg",
+       "die Gewichtskraft"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Steht W nach einer Zahl, ist es eine Einheit."
+     ],
+     "loesung": [
+      "Hinter der Zahl steht die Einheit: W heißt hier Watt."
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Ein Kran verrichtet $W = 300\\,\\mathrm{J}$. Gib an, was W hier bedeutet.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "die Arbeit",
+       "die Einheit Watt",
+       "den Wirkungsgrad",
+       "die Leistung"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Steht W vor dem Gleichheitszeichen, ist es eine Größe."
+     ],
+     "loesung": [
+      "Vor dem Gleichheitszeichen steht das Formelzeichen: $W$ ist die Arbeit, ihre Einheit ist J."
+     ],
+     "id": "c"
+    },
+    {
+     "text": "Lege die Formel für die Leistung.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$P$",
+       "$W$",
+       "$t$",
+       "=",
+       ":",
+       "·"
+      ],
+      "loesungen": [
+       [
+        "$P$",
+        "=",
+        "$W$",
+        ":",
+        "$t$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Leistung ist Arbeit je Sekunde."
+     ],
+     "loesung": [
+      "$P = W : t$"
+     ],
+     "id": "d"
+    }
+   ],
+   "fehlerbilder": [
+    "F1"
+   ]
+  },
+  {
+   "id": "L2",
+   "welt": "L",
+   "art": "Blitzrunde",
+   "titel": "Umrechnen",
+   "minuten": 1,
+   "kontext": "Gib die Ergebnisse in der angegebenen Einheit an.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Rechne 2,5 kW in W um.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 2500,
+      "einheit": "W",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 250,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       },
+       {
+        "wert": 25,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       }
+      ]
+     },
+     "hilfen": [
+      "1 kW = 1 000 W"
+     ],
+     "loesung": [
+      "$2{,}5\\,\\mathrm{kW} = 2\\,500\\,\\mathrm{W}$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Rechne 4 min in s um.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 240,
+      "einheit": "s",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 400,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       },
+       {
+        "wert": 4,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       }
+      ]
+     },
+     "hilfen": [
+      "1 min = 60 s"
+     ],
+     "loesung": [
+      "$4\\,\\mathrm{min} = 240\\,\\mathrm{s}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Rechne 1 500 W in kW um.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 1.5,
+      "einheit": "kW",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 15,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       },
+       {
+        "wert": 150,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       }
+      ]
+     },
+     "hilfen": [
+      "1 000 W = 1 kW"
+     ],
+     "loesung": [
+      "$1\\,500\\,\\mathrm{W} = 1{,}5\\,\\mathrm{kW}$"
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F4"
+   ]
+  },
+  {
+   "id": "L3",
+   "welt": "L",
+   "art": "Mission",
+   "titel": "Der Bergsteiger",
+   "minuten": 3,
+   "kontext": "Ein Bergsteiger hat mit Rucksack die Masse 80 kg. Er steigt in 50 min auf einen 600 m höher gelegenen Gipfel. Berechne seine mittlere Leistung.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Tippe auf die markierten Angaben und ordne jeder ihr Formelzeichen zu. Gib dann die gesuchte Größe an.",
+     "pruefung": {
+      "typ": "geg_ges",
+      "angaben": [
+       {
+        "text": "80 kg",
+        "groesse": "$m$"
+       },
+       {
+        "text": "50 min",
+        "groesse": "$t$"
+       },
+       {
+        "text": "600 m",
+        "groesse": "$s$"
+       }
+      ],
+      "symbole": [
+       "$m$",
+       "$F_G$",
+       "$s$",
+       "$t$",
+       "$W$",
+       "$P$"
+      ],
+      "gesucht": "$P$"
+     },
+     "hilfen": [
+      "„600 m höher“ ist der Weg, gegen die Gewichtskraft nach oben."
+     ],
+     "loesung": [
+      "geg.: $m = 80\\,\\mathrm{kg}$, $t = 50\\,\\mathrm{min}$, $s = 600\\,\\mathrm{m}$     ges.: $P$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Rechne die Zeit in Sekunden um.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 3000,
+      "einheit": "s",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 50,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       },
+       {
+        "wert": 5000,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       }
+      ]
+     },
+     "hilfen": [
+      "1 min = 60 s"
+     ],
+     "loesung": [
+      "$t = 50\\,\\mathrm{min} = 3\\,000\\,\\mathrm{s}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Berechne die Gewichtskraft.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 784.8,
+      "einheit": "N",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 800,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "$F_G = m \\cdot g$"
+     ],
+     "loesung": [
+      "$F_G = 80\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 784{,}8\\,\\mathrm{N}$"
+     ],
+     "id": "c"
+    },
+    {
+     "text": "Berechne die Arbeit.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 470880.0,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 48000,
+        "hinweis": "Du hast die Masse eingesetzt. In die Formel gehört eine Kraft: erst $F_G = m \\cdot g$ berechnen."
+       },
+       {
+        "wert": 480000,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "$W = F_G \\cdot s$"
+     ],
+     "loesung": [
+      "$W = 784{,}8\\,\\mathrm{N} \\cdot 600\\,\\mathrm{m} = 470\\,880\\,\\mathrm{J}$"
+     ],
+     "id": "d"
+    },
+    {
+     "text": "Berechne die mittlere Leistung.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 156.96,
+      "einheit": "W",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 9417.6,
+        "hinweis": "Du hast die Zeit in Minuten eingesetzt. Rechne mit 3 000 s."
+       },
+       {
+        "wert": 160,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "$P = W : t$"
+     ],
+     "loesung": [
+      "$P = \\dfrac{470\\,880\\,\\mathrm{J}}{3\\,000\\,\\mathrm{s}} = 156{,}96\\,\\mathrm{W}$"
+     ],
+     "id": "e"
+    }
+   ],
+   "fehlerbilder": [
+    "F7",
+    "F4",
+    "F3",
+    "F11"
+   ]
+  },
+  {
+   "id": "X1",
+   "welt": "X",
+   "art": "Gipfel",
+   "titel": "Größen-Chaos",
+   "minuten": 4,
+   "kontext": "Am Gipfel wird alles gemischt.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Ordne jeder Einheit die passende Größe zu.",
+     "pruefung": {
+      "typ": "zuordnen",
+      "spalten": [
+       "Einheit",
+       "Größe"
+      ],
+      "zeilen": [
+       [
+        "N",
+        "Kraft"
+       ],
+       [
+        "J",
+        "Arbeit oder Energie"
+       ],
+       [
+        "W",
+        "Leistung"
+       ],
+       [
+        "kg",
+        "Masse"
+       ],
+       [
+        "N/kg",
+        "Ortsfaktor"
+       ],
+       [
+        "keine Einheit",
+        "Wirkungsgrad"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Joule passt zu zwei Größen."
+     ],
+     "loesung": [
+      "N: Kraft · J: Arbeit oder Energie · W: Leistung · kg: Masse · N/kg: Ortsfaktor · ohne Einheit: Wirkungsgrad"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Anna und Ben tragen gleich schwere Kisten in den zweiten Stock. Anna braucht 30 s, Ben 50 s. Gib an, wer die größere Arbeit verrichtet.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Beide verrichten die gleiche Arbeit.",
+       "Anna",
+       "Ben"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Arbeit ist Kraft mal Weg. Spielt die Zeit eine Rolle?"
+     ],
+     "loesung": [
+      "Gleiche Kraft, gleicher Weg, also gleiche Arbeit."
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Gib an, wer die größere Leistung hat.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "Anna",
+       "Ben",
+       "Beide gleich"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Leistung ist Arbeit je Sekunde."
+     ],
+     "loesung": [
+      "Anna: Sie verrichtet dieselbe Arbeit in kürzerer Zeit."
+     ],
+     "id": "c"
+    },
+    {
+     "text": "Konfusius berechnet die Leistung eines Motors, der in 2 min die Arbeit 6 kJ verrichtet. Tippe auf die Zeile, in der der Fehler steht.",
+     "pruefung": {
+      "typ": "fehlersuche",
+      "zeilen": [
+       "geg.:  $W = 6\\,\\mathrm{kJ}$, $t = 2\\,\\mathrm{min}$     ges.:  $P$",
+       "$P = W : t$",
+       "$P = 6\\,\\mathrm{kJ} : 2\\,\\mathrm{min}$",
+       "$P = 3\\,\\mathrm{W}$"
+      ],
+      "falsch": 3
+     },
+     "hilfen": [
+      "Rechne 6 kJ und 2 min um und prüfe das Ergebnis."
+     ],
+     "loesung": [
+      "Die letzte Zeile: 6 kJ : 2 min ergibt 3 kJ je Minute, nicht 3 W. Vor dem Teilen umrechnen: 6 000 J : 120 s."
+     ],
+     "id": "d"
+    },
+    {
+     "text": "Berechne die richtige Leistung.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 50,
+      "einheit": "W",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 3,
+        "hinweis": "Rechne zuerst um: 6 kJ = 6 000 J und 2 min = 120 s."
+       },
+       {
+        "wert": 3000,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       },
+       {
+        "wert": 0.05,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       }
+      ]
+     },
+     "hilfen": [
+      "6 kJ = 6 000 J, 2 min = 120 s"
+     ],
+     "loesung": [
+      "$P = \\dfrac{6\\,000\\,\\mathrm{J}}{120\\,\\mathrm{s}} = 50\\,\\mathrm{W}$"
+     ],
+     "id": "e"
+    }
+   ],
+   "fehlerbilder": [
+    "F2",
+    "F9",
+    "F4"
+   ]
+  },
+  {
+   "id": "Z1",
+   "welt": "Z",
+   "art": "Mission",
+   "titel": "Seilklettern",
+   "minuten": 3,
+   "kontext": "Lena hat die Masse 45 kg. Sie klettert mit der Leistung 400 W ein 5 m hohes Seil hinauf. Berechne die Zeit, die sie dafür braucht.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Tippe auf die markierten Angaben und ordne jeder ihr Formelzeichen zu. Gib dann die gesuchte Größe an.",
+     "pruefung": {
+      "typ": "geg_ges",
+      "angaben": [
+       {
+        "text": "45 kg",
+        "groesse": "$m$"
+       },
+       {
+        "text": "400 W",
+        "groesse": "$P$"
+       },
+       {
+        "text": "5 m",
+        "groesse": "$s$"
+       }
+      ],
+      "symbole": [
+       "$m$",
+       "$F_G$",
+       "$s$",
+       "$t$",
+       "$W$",
+       "$P$"
+      ],
+      "gesucht": "$t$"
+     },
+     "hilfen": [
+      "Hier ist W eine Einheit. Welche Größe wird in Watt gemessen?"
+     ],
+     "loesung": [
+      "geg.: $m = 45\\,\\mathrm{kg}$, $P = 400\\,\\mathrm{W}$, $s = 5\\,\\mathrm{m}$     ges.: $t$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne die Arbeit.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 2207.25,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 225,
+        "hinweis": "Du hast die Masse eingesetzt. In die Formel gehört eine Kraft: erst $F_G = m \\cdot g$ berechnen."
+       },
+       {
+        "wert": 2250,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 441.45,
+        "hinweis": "Das ist erst die Gewichtskraft."
+       }
+      ]
+     },
+     "hilfen": [
+      "Zuerst $F_G = m \\cdot g$, dann $W = F_G \\cdot s$."
+     ],
+     "loesung": [
+      "$F_G = 45\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 441{,}45\\,\\mathrm{N}$",
+      "$W = 441{,}45\\,\\mathrm{N} \\cdot 5\\,\\mathrm{m} = 2\\,207{,}25\\,\\mathrm{J}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Stelle die Formel für die Leistung nach der Zeit um.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$t$",
+       "$W$",
+       "$P$",
+       "=",
+       ":",
+       "·"
+      ],
+      "loesungen": [
+       [
+        "$t$",
+        "=",
+        "$W$",
+        ":",
+        "$P$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Aus $P = W : t$ wird durch Umstellen $t = \\dots$"
+     ],
+     "loesung": [
+      "$t = W : P$"
+     ],
+     "id": "c"
+    },
+    {
+     "text": "Berechne die Zeit.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 5.52,
+      "einheit": "s",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 0.18,
+        "hinweis": "Du hast vertauscht: $t = W : P$, die Arbeit steht oben."
+       },
+       {
+        "wert": 882900.0,
+        "hinweis": "Du hast multipliziert. Stelle $P = W : t$ nach $t$ um."
+       },
+       {
+        "wert": 5.63,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "$t = W : P$"
+     ],
+     "loesung": [
+      "$t = \\dfrac{2\\,207{,}25\\,\\mathrm{J}}{400\\,\\mathrm{W}} = 5{,}52\\,\\mathrm{s}$"
+     ],
+     "id": "d"
+    }
+   ],
+   "fehlerbilder": [
+    "F7",
+    "F5",
+    "F3",
+    "F11"
+   ]
+  },
+  {
+   "id": "Z2",
+   "welt": "Z",
+   "art": "Mission",
+   "titel": "Der Aufzug",
+   "minuten": 3,
+   "kontext": "Der Motor eines Lastenaufzugs nimmt 50 kJ elektrische Energie auf. Damit hebt der Aufzug eine Last mit der Masse 300 kg um 12 m nach oben. Berechne den Wirkungsgrad.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Gib an, welche Energie hier nutzbar ist.",
+     "pruefung": {
+      "typ": "auswahl",
+      "optionen": [
+       "die Hubarbeit an der Last",
+       "die 50 kJ elektrische Energie",
+       "die thermische Energie im Motor",
+       "die Gewichtskraft der Last"
+      ],
+      "richtig": [
+       0
+      ],
+      "mehrfach": false
+     },
+     "hilfen": [
+      "Wozu ist ein Aufzug da?"
+     ],
+     "loesung": [
+      "Nutzbar ist die Hubarbeit an der Last. Die 50 kJ sind die aufgewandte Energie."
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne die nutzbare Energie.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 35316.0,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 3600,
+        "hinweis": "Du hast die Masse eingesetzt. In die Formel gehört eine Kraft: erst $F_G = m \\cdot g$ berechnen."
+       },
+       {
+        "wert": 36000,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       }
+      ]
+     },
+     "hilfen": [
+      "Hubarbeit: zuerst $F_G = m \\cdot g$, dann $W = F_G \\cdot s$."
+     ],
+     "loesung": [
+      "$F_G = 300\\,\\mathrm{kg} \\cdot 9{,}81\\,\\tfrac{\\mathrm{N}}{\\mathrm{kg}} = 2\\,943\\,\\mathrm{N}$",
+      "$E_{nutz} = W = 2\\,943\\,\\mathrm{N} \\cdot 12\\,\\mathrm{m} = 35\\,316\\,\\mathrm{J}$"
+     ],
+     "id": "b"
+    },
+    {
+     "text": "Berechne den Wirkungsgrad als Dezimalzahl.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 0.706,
+      "einheit": "",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 1.42,
+        "hinweis": "Du hast vertauscht. Oben steht die nutzbare Energie."
+       },
+       {
+        "wert": 0.72,
+        "hinweis": "Fast: Rechne mit g = 9,81 N/kg."
+       },
+       {
+        "wert": 706.32,
+        "hinweis": "Rechne 50 kJ zuerst in 50 000 J um."
+       }
+      ]
+     },
+     "hilfen": [
+      "$\\eta = E_{nutz} : E_{auf}$, rechne 50 kJ in J um."
+     ],
+     "loesung": [
+      "$\\eta = \\dfrac{35\\,316\\,\\mathrm{J}}{50\\,000\\,\\mathrm{J}} \\approx 0{,}71$"
+     ],
+     "id": "c"
+    }
+   ],
+   "fehlerbilder": [
+    "F6",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "id": "Z3",
+   "welt": "Z",
+   "art": "Blitzrunde",
+   "titel": "Die Pumpe",
+   "minuten": 2,
+   "kontext": "Eine Pumpe mit der Leistung 1,5 kW läuft 4 min lang.",
+   "abbildung": null,
+   "teile": [
+    {
+     "text": "Stelle die Formel für die Leistung nach der Arbeit um.",
+     "pruefung": {
+      "typ": "formel",
+      "bausteine": [
+       "$W$",
+       "$P$",
+       "$t$",
+       "=",
+       ":",
+       "·"
+      ],
+      "loesungen": [
+       [
+        "$W$",
+        "=",
+        "$P$",
+        "·",
+        "$t$"
+       ],
+       [
+        "$W$",
+        "=",
+        "$t$",
+        "·",
+        "$P$"
+       ]
+      ]
+     },
+     "hilfen": [
+      "Multipliziere beide Seiten von $P = W : t$ mit $t$."
+     ],
+     "loesung": [
+      "$W = P \\cdot t$"
+     ],
+     "id": "a"
+    },
+    {
+     "text": "Berechne die Arbeit der Pumpe.",
+     "pruefung": {
+      "typ": "zahl",
+      "wert": 360000,
+      "einheit": "J",
+      "toleranz_rel": 0.01,
+      "fehler": [
+       {
+        "wert": 6,
+        "hinweis": "Rechne beide Angaben zuerst um: 1,5 kW = 1 500 W und 4 min = 240 s."
+       },
+       {
+        "wert": 6000,
+        "hinweis": "Rechne die Minuten zuerst in Sekunden um: 1 min = 60 s."
+       },
+       {
+        "wert": 360,
+        "hinweis": "Prüfe die Einheit: 1 kJ = 1 000 J und 1 kW = 1 000 W."
+       }
+      ]
+     },
+     "hilfen": [
+      "Rechne zuerst um: 1,5 kW = 1 500 W und 4 min = 240 s."
+     ],
+     "loesung": [
+      "$W = 1\\,500\\,\\mathrm{W} \\cdot 240\\,\\mathrm{s} = 360\\,000\\,\\mathrm{J}$"
+     ],
+     "id": "b"
+    }
+   ],
+   "fehlerbilder": [
+    "F5",
+    "F4"
+   ]
+  }
+ ],
+ "fehlerkatalog": [
+  {
+   "id": "F1",
+   "kurz": "Formelzeichen und Einheit verwechselt, vor allem das doppelte W",
+   "beispiel": "W für die Arbeit und W für die Einheit Watt; J und W; N und J",
+   "wo": "G1, A1, L1, Gipfel a"
+  },
+  {
+   "id": "F2",
+   "kurz": "Größe und Einheit passen nicht zusammen",
+   "beispiel": "Gewichtskraft in kg, Arbeit in N, Wirkungsgrad mit Einheit",
+   "wo": "G1, G3, A1, N1, Gipfel a"
+  },
+  {
+   "id": "F3",
+   "kurz": "Masse statt Gewichtskraft in die Formel eingesetzt",
+   "beispiel": "W = 250 kg · 8 m = 2 000 J statt 19 620 J",
+   "wo": "A3, E4, L3, Z1, Z2"
+  },
+  {
+   "id": "F4",
+   "kurz": "Einheiten nicht umgerechnet",
+   "beispiel": "45 min statt 2 700 s, 6 kJ statt 6 000 J, 100 g statt 0,1 kg, kW statt W",
+   "wo": "G2, A3, L2, L3, Gipfel d, Z3"
+  },
+  {
+   "id": "F5",
+   "kurz": "Formel falsch umgestellt",
+   "beispiel": "t = P : W statt t = W : P, m = F_G · g statt m = F_G : g",
+   "wo": "G2, N4, Z1"
+  },
+  {
+   "id": "F6",
+   "kurz": "Beim Wirkungsgrad die falschen Größen genommen",
+   "beispiel": "Werte vertauscht (η > 1), Abwärme statt nutzbarer Energie eingesetzt, nutzbare Energie durch die Abwärme statt durch die aufgewandte Energie geteilt",
+   "wo": "N2, N3, N4, Z2"
+  },
+  {
+   "id": "F7",
+   "kurz": "Gegebene und gesuchte Größen nicht aus dem Text erkannt",
+   "beispiel": "„um 8 m nach oben“ ist der Weg s, „in 20 s“ wird für die Arbeit nicht gebraucht, „mit der Leistung 400 W“ ist P",
+   "wo": "A3, N2, L3, Z1"
+  },
+  {
+   "id": "F8",
+   "kurz": "Arbeit ohne Weg oder Kraft quer zum Weg",
+   "beispiel": "Tasche halten, Tasche waagerecht tragen (keine Hubarbeit)",
+   "wo": "A2"
+  },
+  {
+   "id": "F9",
+   "kurz": "Arbeit und Leistung verwechselt",
+   "beispiel": "„Der Schnellere verrichtet mehr Arbeit.“",
+   "wo": "Gipfel b und c"
+  },
+  {
+   "id": "F10",
+   "kurz": "Energie verbraucht statt umgewandelt, Energieformen verwechselt",
+   "beispiel": "„Die Bewegungsenergie ist weg.“ Wo die Lage- und wo die Bewegungsenergie maximal ist",
+   "wo": "E1, E2, E3, E4"
+  },
+  {
+   "id": "F11",
+   "kurz": "Mit g = 10 N/kg statt 9,81 N/kg gerechnet",
+   "beispiel": "W = 20 000 J statt 19 620 J",
+   "wo": "alle Aufgaben mit Masse: Rückmeldung „Rechne mit g = 9,81 N/kg.“"
+  }
+ ]
+}
